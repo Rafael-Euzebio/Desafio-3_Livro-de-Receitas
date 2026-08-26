@@ -93,7 +93,7 @@ export function Home() {
             placeholder="Buscar receita por nome..."
             onChange={handleSearchChange}
             maxLength={60}
-            className="w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
+            className="w-full px-4 py-2 border border-gray-300 text-black rounded-lg shadow-sm focus:ring-2 focus:ring-amber-500 focus:border-amber-500 outline-none transition-colors"
           />
         </div> 
       </div>
