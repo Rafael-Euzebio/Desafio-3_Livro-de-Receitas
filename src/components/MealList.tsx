@@ -40,7 +40,7 @@ export function MealList({
             />
           </div>
 
-          <div className="p-3 sm:p-4 min-w-0">
+          <div className="p-3 sm:p-4 md:p-2 min-w-0">
             <h3 className="font-semibold text-gray-800 text-base sm:text-lg line-clamp-1 group-hover:text-amber-600 transition-colors">
               {recipe.strMeal}
             </h3>

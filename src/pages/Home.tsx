@@ -6,7 +6,7 @@ import { List } from 'react-window';
 import { ErrorComponent } from '../components/ErrorComponent';
 import { useColumns } from '../hooks/useColumns';
 
-const skeletonCategories = Array.from({ length: 14 })
+const skeletonCategories = Array.from({ length: 6 })
 const skeletonRecipes = Array.from({ length: 15 })
 
 export function Home() {
